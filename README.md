@@ -1,14 +1,6 @@
 🇮🇳 India Unemployment Analysis
 Analyzing the impact of COVID-19 on unemployment across Indian states using Python in Google Colab.
 
-**How to Run**
-
-Open colab.research.google.com
-Upload India_Unemployment_Analysis.ipynb
-Run Step 2 — upload both CSV files when prompted
-Run all remaining cells top to bottom
-
-
 **What's Inside**
 
 Data cleaning — date parsing, null removal, COVID phase tagging
@@ -20,6 +12,7 @@ Policy insights — key statistics and recommendations
 
 
 **Libraries**
+
 pandas · numpy · matplotlib · seaborn · plotly
 
 All pre-installed in Colab. plotly is auto-installed by the notebook.
