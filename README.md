@@ -3,13 +3,12 @@ Analyzing the impact of COVID-19 on unemployment across Indian states using Pyth
 
 **What's Inside**
 
-Data cleaning — date parsing, null removal, COVID phase tagging
-EDA — distributions, Rural vs Urban trends, national trend line
-COVID impact — Pre-COVID vs Lockdown vs Recovery comparison
-Regional analysis — state heatmap, interactive India map
-Seasonal trends — monthly baselines, state-level volatility
-Policy insights — key statistics and recommendations
-
+Data cleaning - date parsing, null removal, COVID phase tagging
+EDA - distributions, Rural vs Urban trends, national trend line
+COVID impact - Pre-COVID vs Lockdown vs Recovery comparison
+Regional analysis - state heatmap, interactive India map
+Seasonal trends - monthly baselines, state-level volatility
+Policy insights - key statistics and recommendations
 
 **Libraries**
 
